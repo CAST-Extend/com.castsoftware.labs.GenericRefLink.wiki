@@ -139,5 +139,6 @@ none
 
 ## Version 1.1.0 Release Notes
 *  First public version
+General reference pattern from file to  Cast Object link using XML configuration specification file placing the regex reference pattern ,search file extension and cast object type need to be linked.
 
 
