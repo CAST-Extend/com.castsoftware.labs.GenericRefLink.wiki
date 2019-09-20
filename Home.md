@@ -12,14 +12,21 @@ It manages the following aspects:
   -   
 
    
-RegexPatternBefore - RegexPatternAfter	- Any Pattern before/after or can be blank
-RegexPattern--Reg pattern cannot be null or blank  Note: pattern is enough additional start/end quote “ ‘ is not required.
-RefFileExtension--Search source file extension example .JSP or .JAVA or .CSHARP
-RefFileCastCatergory--	Example jsp   CAST_Web_All_Files Java -JV File 
-TargetObjectCategory--	Example: JV_METHOD Type
-TargetObjectname--	name
-LinkType	--Link type calllink
-LinkOrginRef---	True – arrow link direction from ref to object / False – arrow link Cast object to ref file
+*	RegexPatternBefore - RegexPatternAfter	- Any Pattern before/after or can be blank.
+
+*	RegexPattern--Reg pattern cannot be null or blank  Note: pattern is enough additional start/end quote “ ‘ is not required.
+
+*	RefFileExtension--Search source file extension example .JSP or .JAVA or .CSHARP.
+
+*	RefFileCastCatergory--	Example jsp   CAST_Web_All_Files Java -JV File .
+
+*	TargetObjectCategory--	Example: JV_METHOD Type.
+
+*	TargetObjectname--	name.
+
+*	LinkType	--Link type calllink.
+
+*	LinkOrginRef---	True – arrow link direction from ref to object / False – arrow link Cast object to ref file.
 
 Note : 
 *	No limit to search (copy xml search node set appropriate values) .
