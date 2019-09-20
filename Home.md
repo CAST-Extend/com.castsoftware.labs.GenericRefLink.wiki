@@ -9,18 +9,21 @@ It manages the following aspects:
 * Create links to Cast objects as per the Regex search and file extension specification in the XML config file:
   
 * sample **generic.xml** XML Specification or config file
-  -   <Search>
-          <RegexPatternBefore></RegexPatternBefore>
-          <RegexPattern>action[]*\={\"\"}+([a-zA-Z0-9]+"(.*?)</RegexPattern>
-	  <RegexPatternAfter></RegexPatternAfter>
-	  <RefFileExtension>.jsp</RefFileExtension>
-	  <RefFileCastCatergory>CAST_Web_All_Files</RefFileCastCatergory>
-          <TargetObjectCategory>JV_METHOD</TargetObjectCategory>
-          <TargetObjectname></TargetObjectname>
-          <LinkType>callLink</LinkType>
-          <LinkOrginRef>True</LinkOrginRef>
-      </Search>
+  -   
 
+   
+RegexPatternBefore - RegexPatternAfter	- Any Pattern before/after or can be blank
+RegexPattern--Reg pattern cannot be null or blank  Note: pattern is enough additional start/end quote “ ‘ is not required.
+RefFileExtension--Search source file extension example .JSP or .JAVA or .CSHARP
+RefFileCastCatergory--	Example jsp   CAST_Web_All_Files Java -JV File 
+TargetObjectCategory--	Example: JV_METHOD Type
+TargetObjectname--	name
+LinkType	--Link type calllink
+LinkOrginRef---	True – arrow link direction from ref to object / False – arrow link Cast object to ref file
+
+Note : 
+*	No limit to search (copy xml search node set appropriate values) .
+*	Multiple  regex pattern on same file is allowed (copy search node set) .
 
 # In what situation should you install this extension?
 When your  application links are missing, have a Regex pattern and you want to compute transactions.
